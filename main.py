@@ -251,7 +251,7 @@ class ContentPipelineFlow(Flow[ContentPipelineState]):
             if content_type == "blog":
                 return "remake_blog"
             elif content_type == "linkedin":
-                return "remake_linkedin"
+                return "remake_linkedin_post"
             else:
                 return "remake_tweet"
 
